@@ -1,6 +1,11 @@
 # nostr-zap-view
 [![NPM](https://img.shields.io/npm/v/nostr-zap-view.svg)](https://www.npmjs.com/package/nostr-zap-view)
 
+> [!NOTE]
+> The successor is **[anyzap](https://github.com/Lokuyow/anyzap)**, which can also send Zaps. Buttons with `data-nzv-id` work with it as they are: change the address of the script to `https://cdn.jsdelivr.net/npm/anyzap@1`. The dialog looks different and shows no totals. If you import the npm package, see [the README of anyzap](https://github.com/Lokuyow/anyzap#coming-from-nostr-zap-view-or-nostr-zap).
+>
+> 後継は **[anyzap](https://github.com/Lokuyow/anyzap)** です。Zapの送信もできます。`data-nzv-id` を付けたボタンはそのままで、スクリプトのURLを `https://cdn.jsdelivr.net/npm/anyzap@1` に替えると動きます。ダイアログの見た目は変わり、合計は出ません。npmから読み込んでいる場合は、[anyzapのREADME](https://github.com/Lokuyow/anyzap#coming-from-nostr-zap-view-or-nostr-zap)を見てください。
+
 View any Nostr Zaps from anywhere, supporting npub, nprofile, note, nevent, and naddr identifiers.
 
 Example page: https://lokuyow.github.io/nostr-zap-view/
