@@ -2,9 +2,21 @@
 [![NPM](https://img.shields.io/npm/v/nostr-zap-view.svg)](https://www.npmjs.com/package/nostr-zap-view)
 
 > [!NOTE]
-> The successor is **[anyzap](https://github.com/Lokuyow/anyzap)**, which can also send Zaps. Buttons with `data-nzv-id` work with it as they are: change the address of the script to `https://cdn.jsdelivr.net/npm/anyzap@1`. The dialog looks different and shows no totals. If you import the npm package, see [the README of anyzap](https://github.com/Lokuyow/anyzap#coming-from-nostr-zap-view-or-nostr-zap).
+> The successor is **[anyzap](https://github.com/Lokuyow/anyzap)**, which can also send Zaps. To move a button to it, change the script and the attributes as below. `data-anyzap-view="list"` opens the received Zaps first, as before. The dialog looks different and shows no totals. If you import the npm package, see [From JavaScript](https://github.com/Lokuyow/anyzap#from-javascript) in the README of anyzap.
 >
-> 後継は **[anyzap](https://github.com/Lokuyow/anyzap)** です。Zapの送信もできます。`data-nzv-id` を付けたボタンはそのままで、スクリプトのURLを `https://cdn.jsdelivr.net/npm/anyzap@1` に替えると動きます。ダイアログの見た目は変わり、合計は出ません。npmから読み込んでいる場合は、[anyzapのREADME](https://github.com/Lokuyow/anyzap#coming-from-nostr-zap-view-or-nostr-zap)を見てください。
+> 後継は **[anyzap](https://github.com/Lokuyow/anyzap)** です。Zapの送信もできます。ボタンを移すには、スクリプトと属性を下のように書き替えてください。`data-anyzap-view="list"` を付けると、今までどおり届いたZapの一覧が先に開きます。ダイアログの見た目は変わり、合計は出ません。npmから読み込んでいる場合は、anyzapのREADMEの [From JavaScript](https://github.com/Lokuyow/anyzap#from-javascript) を見てください。
+>
+> ```html
+> <button data-anyzap-target="npub1..." data-anyzap-view="list">View zaps 👀</button>
+> <script src="https://cdn.jsdelivr.net/npm/anyzap@1" async></script>
+> ```
+>
+> | nostr-zap-view | anyzap |
+> | --- | --- |
+> | `data-nzv-id` | `data-anyzap-target` |
+> | `data-title` | `data-anyzap-heading` |
+> | `data-relay-urls` | `data-anyzap-relays` |
+> | `data-zap-color-mode` | `data-anyzap-amount-colors` |
 
 View any Nostr Zaps from anywhere, supporting npub, nprofile, note, nevent, and naddr identifiers.
 
